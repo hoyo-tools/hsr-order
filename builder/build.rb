@@ -8,7 +8,7 @@ require_relative 'events'
 
 content = []
 
-versions = VersionHelper::VERSIONS
+versions = VersionHelper.fetch_versions
 
 versions.each do |version|
   next if version[:version] == 'Pre'
