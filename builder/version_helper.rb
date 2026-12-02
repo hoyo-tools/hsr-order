@@ -36,7 +36,10 @@ module VersionHelper
     { version: '4.1',  start: '2026-03-25', end: '2026-04-21' },
     { version: '4.2',  start: '2026-04-22', end: '2026-05-31' },
     { version: '4.3',  start: '2026-06-01', end: '2026-07-14' },
-    { version: '4.4',  start: '2026-07-15', end: Date.today.to_s }
+    { version: '4.4',  start: '2026-07-15', end: '2026--8-25' },
+    { version: '4.5',  start: '2026-08-26', end: '2026-09-27' },
+    { version: '4.6',  start: '2026-09-28', end: '2026-11-10' },
+    { version: '4.7',  start: '2026-11-11', end: Date.today.to_s }
   ].freeze
 
   def self.check(date)
