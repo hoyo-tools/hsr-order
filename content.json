@@ -1,1407 +1,1421 @@
 [
   {
+    "title": "Traveler from the Film Reel",
+    "date": "2026-12-23",
+    "version": "4.8",
+    "type": "Mission",
+    "series": "Trailblaze"
+  },
+  {
+    "title": "Planarcadia Reverie",
+    "date": "2026-12-23",
+    "version": "4.8",
+    "type": "Mission",
+    "series": "Trailblaze Continuances"
+  },
+  {
     "title": "Now, Lay Laughter to All Stars",
-    "date": null,
+    "date": "2026-11-11",
     "version": "4.7",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Floating Grease Chronicles: The Reason for Poetry",
-    "date": null,
+    "date": "2026-11-11",
     "version": "4.7",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Intergalactic Mega Supreme Big Lotto",
-    "date": null,
+    "date": "2026-11-11",
     "version": "4.7",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Dance With the Beast Before Moonrise",
-    "date": null,
+    "date": "2026-09-28",
     "version": "4.6",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "The Metamorphosis",
-    "date": null,
+    "date": "2026-09-28",
     "version": "4.6",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "To Roll the Stars in Astropolis",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "How to Lose Your Way to the Top: The Zero-Dollar Strategy",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Belle of Astropolis",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Floating Grease Chronicles: A Page of A Thousand Stars",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Postmortem Employment Center",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Secrets of a City",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Tousled Detective (Adventure Mission)",
-    "date": null,
+    "date": "2026-08-26",
     "version": "4.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "In Ravages Does the Whistle Sound",
-    "date": null,
+    "date": "2026-07-15",
     "version": "4.4",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Imagenae: Holy Grail War (Trailblaze Continuance)",
-    "date": null,
+    "date": "2026-07-15",
     "version": "4.4",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Arcadia Panorama",
-    "date": null,
+    "date": "2026-07-15",
     "version": "4.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Delusional Theater",
-    "date": null,
+    "date": "2026-07-15",
     "version": "4.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Floating Grease Chronicles: Literary Fragment (Adventure Mission)",
-    "date": null,
+    "date": "2026-07-15",
     "version": "4.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Lethe Below the Living",
-    "date": null,
+    "date": "2026-06-01",
     "version": "4.3",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Arcadia Panorama",
-    "date": null,
+    "date": "2026-06-01",
     "version": "4.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "So Laughed the Masses",
-    "date": null,
+    "date": "2026-04-22",
     "version": "4.2",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Blood of the Lone Wolf",
-    "date": null,
+    "date": "2026-04-22",
     "version": "4.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Unraveled for Daybreak",
-    "date": null,
+    "date": "2026-03-25",
     "version": "4.1",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Arcadia Panorama",
-    "date": null,
+    "date": "2026-03-25",
     "version": "4.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Floating Grease Chronicles: 5 and 11",
-    "date": null,
+    "date": "2026-03-25",
     "version": "4.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Welcome to Arcadia",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Arcadia Panorama",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Delusional Theater",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A Bouquet for the Blessed",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Duomensional Walk",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Floating Grease Chronicles",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Millennium Killer",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Comic With No Answers",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Thirty First Dates",
-    "date": null,
+    "date": "2026-02-13",
     "version": "4.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Memories are the Prelude to Dreams",
-    "date": null,
+    "date": "2025-12-17",
     "version": "3.8",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "As Tomorrow Became Yesterday",
-    "date": null,
+    "date": "2025-11-05",
     "version": "3.7",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "As I've Written (Adventure Mission)",
-    "date": null,
+    "date": "2025-11-05",
     "version": "3.7",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Back to Earth in Evernight",
-    "date": null,
+    "date": "2025-09-24",
     "version": "3.6",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Knot-Tier Saga",
-    "date": null,
+    "date": "2025-09-24",
     "version": "3.6",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Bartholos's Troubles",
-    "date": null,
+    "date": "2025-09-24",
     "version": "3.6",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Before Their Deaths",
-    "date": null,
+    "date": "2025-08-13",
     "version": "3.5",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Amphoreus Annals",
-    "date": null,
+    "date": "2025-08-13",
     "version": "3.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "For the Sun is Set to Die",
-    "date": null,
+    "date": "2025-07-02",
     "version": "3.4",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Sweet Dreams and the Holy Grail (Trailblaze Continuance)",
-    "date": null,
+    "date": "2025-07-02",
     "version": "3.4",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Resplendent Ambrosia",
-    "date": null,
+    "date": "2025-07-02",
     "version": "3.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Ripples Destined to Rise Again",
-    "date": null,
+    "date": "2025-07-02",
     "version": "3.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Fall at Dawn's Rise",
-    "date": null,
+    "date": "2025-05-21",
     "version": "3.3",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Amphoreus Annals",
-    "date": null,
+    "date": "2025-05-21",
     "version": "3.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Ancient Verse of the Sky",
-    "date": null,
+    "date": "2025-05-21",
     "version": "3.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Grieving Embers",
-    "date": null,
+    "date": "2025-05-21",
     "version": "3.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Through the Petals in the Land of Repose",
-    "date": null,
+    "date": "2025-04-09",
     "version": "3.2",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Amphoreus Annals",
-    "date": null,
+    "date": "2025-04-09",
     "version": "3.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Gold Specimen Goat",
-    "date": null,
+    "date": "2025-04-09",
     "version": "3.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Chirping Secret Treasure?",
-    "date": null,
+    "date": "2025-04-09",
     "version": "3.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Light Slips the Gate, Shadow Greets the Throne",
-    "date": null,
+    "date": "2025-02-26",
     "version": "3.1",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Amphoreus Annals",
-    "date": null,
+    "date": "2025-02-26",
     "version": "3.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Janus' Maze (Adventure Mission)",
-    "date": null,
+    "date": "2025-02-26",
     "version": "3.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Vita Infinita (Companion Mission Chapter)",
-    "date": null,
+    "date": "2025-02-26",
     "version": "3.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Heroic Saga of Flame-Chase",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Searching for You",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Amphoreus Annals",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Chirping Secret",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Disquieting Dream",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Golden Scapegoat (Adventure Mission)",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "I Once Was In Arcadia",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Whereto Shall We Go",
-    "date": null,
+    "date": "2025-01-15",
     "version": "3.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A New Venture on the Eighth Dawn",
-    "date": null,
+    "date": "2024-12-04",
     "version": "2.7",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Banana Outrage: Battles Without Ninja and Humanity",
-    "date": null,
+    "date": "2024-10-23",
     "version": "2.6",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Antinomic Waltz",
-    "date": null,
+    "date": "2024-10-23",
     "version": "2.6",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Clockwork",
-    "date": null,
+    "date": "2024-10-23",
     "version": "2.6",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Finest Duel Under the Pristine Blue (II)",
-    "date": null,
+    "date": "2024-09-10",
     "version": "2.5",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "By Way of Old",
-    "date": null,
+    "date": "2024-09-10",
     "version": "2.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Seeking Savant",
-    "date": null,
+    "date": "2024-09-10",
     "version": "2.5",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Finest Duel Under the Pristine Blue (I)",
-    "date": null,
+    "date": "2024-07-31",
     "version": "2.4",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Swords to Plowshares",
-    "date": null,
+    "date": "2024-07-31",
     "version": "2.4",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Hexanexus: Development Team Interview",
-    "date": null,
+    "date": "2024-07-31",
     "version": "2.4",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Farewell, Penacony",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Checking Out",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Cloud-Bound Hearts",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Dreams and the Art of Clock Maintenance (II)",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Grim Film of Finality",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Probability, Aesthetics, and Circuits",
-    "date": null,
+    "date": "2024-06-19",
     "version": "2.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "In Our Time",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Clockwork",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Big Fish, Tiny Pond (III)",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Dream Song",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Hanu's End",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Loothunt in Mazeville",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Scorchsand Vacation",
-    "date": null,
+    "date": "2024-05-08",
     "version": "2.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Cat Among Pigeons",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Clockwork",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Big Fish, Tiny Pond (II)",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Outsourcer",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Package to the Nameless",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Zero-Pay Director",
-    "date": null,
+    "date": "2024-03-27",
     "version": "2.1",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Sound and the Fury",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Masquerade Duet",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Hanu's Prison Break (Adventure Mission)",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Clockwork",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Big Fish, Tiny Pond (I)",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Cosmic Star",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Dreams and the Art of Clock Maintenance (I)",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Envision a Rose Forthcoming",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Goodness Is Rare",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Slaughterhouse",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Trees At Peace",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Thirteen Clocks",
-    "date": null,
+    "date": "2024-02-06",
     "version": "2.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Crown of the Mundane and Divine",
-    "date": null,
+    "date": "2023-12-27",
     "version": "1.6",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "A Foxian Tale of the Haunted (Trailblaze Continuance)",
-    "date": null,
+    "date": "2023-11-15",
     "version": "1.5",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Jolted Awake From a Winter Dream",
-    "date": null,
+    "date": "2023-10-11",
     "version": "1.4",
     "type": "Mission",
     "series": "Trailblaze Continuances"
   },
   {
     "title": "Clouds Leave No Trace",
-    "date": null,
+    "date": "2023-10-11",
     "version": "1.4",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Karmic Clouds Faded, War Banners Folded",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "The Dragon Returns Home",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Mo Cuishle",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Total Recall",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Farther Than The Snow Plains",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Guardian of the Shoreline",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Daily"
   },
   {
     "title": "New Teas Coming Up",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Daily"
   },
   {
     "title": "Wraiths of Mirage",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Swarm Disaster: The Beginning",
-    "date": null,
+    "date": "2023-08-30",
     "version": "1.3",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Topclouded Towerthrust",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Letter from a Strange Woman",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "For I Have Touched the Sky",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Todd Riordan's Academic Research: Glimpsing the Verdant Apothecary's Pouch",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Todd Riordan's Academic Research: The Three Draconic Transformations",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Todd Riordan's Academic Research: Continued",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Bestial Ferocity",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Bestial Ferocity: The End",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Poetic Genius Ingenium",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Eye of the Cosmos",
-    "date": null,
+    "date": "2023-07-19",
     "version": "1.2",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Punklorde Mentality",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "A Knight Stranger",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Frosty Blade's Trial",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Evanesce Like the Morning Dew",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Ghost of the Past",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Daily"
   },
   {
     "title": "Catch Me If You Can",
-    "date": null,
+    "date": "2023-06-07",
     "version": "1.1",
     "type": "Mission",
     "series": "Daily"
   },
   {
     "title": "Today Is Yesterday's Tomorrow",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "In the Withering Wintry Night",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "In the Sweltering Morning Sun",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Windswept Wanderlust",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "Universal Equilibrium",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Trailblaze"
   },
   {
     "title": "The Dawn After the Dark",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Slices of Life Before the Furnace",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Companion"
   },
   {
     "title": "Simulated Universe: Second Closed Beta",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Simulated Universe (Part 1)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Simulated Universe (Part 2)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Good Stuff",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Sensitive Beings (I)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Sensitive Beings (II)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Sensitive Beings (III)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Requiem Mass",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "To: The Faint Star",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Road to Revival",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Guide Paradox",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Out of Reach",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Signs of Fragmentum",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Ever-Changing",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Spirit Traces",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Emptiness of Locus Silentii",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Adventurous Moles",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A Friend in Need Is a Friend Indeed",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A Teacher and a Friend",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A Teacher and a Friend: Interlude",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "A Teacher and a Friend: Continued",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Battle for Health",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Don't Forget About Home",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Excessive Shedding",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Express Regulations: Management Experience",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Express Regulations: Pets on Board",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Fired",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Fleeting Lights",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Friends on the Space Station",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Height Measurement",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Juice Recipe",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Leisure Time",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Light Design in the Express",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Looking For A Disk",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Night on the Great Mine (I)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Night on the Great Mine (II)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Night on the Great Mine (III)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Out of Control",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Ancestor's Drill Bit",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "When Business Comes Knocking",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Pom-Pom With a Stiff Neck",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Pom-Pom's Score",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Reflective Floor",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Routine Inspection",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Sleeplessness",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Space Plant",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Stiff Pom-Pom",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Sudden Sadness",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Survival Wisdom",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Talk to Me",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Taste Test",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Technology Changes Lives",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Conductor's Rewards",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "The Lost Button",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "No One Is Answering",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Vessel of Mediocrity (I)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Vessel of Mediocrity (II)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Vessel of Mediocrity (III)",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
   },
   {
     "title": "Wish You Were Here",
-    "date": null,
+    "date": "2023-04-26",
     "version": "1.0",
     "type": "Mission",
     "series": "Adventure"
@@ -3548,7 +3562,7 @@
     "date": "2021-10-13",
     "series": "HoYoLAB/Articles",
     "type": "Article",
-    "version": null
+    "version": "Pre"
   },
   {
     "title": "Travel Log: Consul Residence",
@@ -3556,7 +3570,7 @@
     "date": "2021-10-17",
     "series": "HoYoLAB/Articles",
     "type": "Article",
-    "version": null
+    "version": "Pre"
   },
   {
     "title": "Travel Log: Svarog Mansion",
@@ -3564,7 +3578,7 @@
     "date": "2021-10-21",
     "series": "HoYoLAB/Articles",
     "type": "Article",
-    "version": null
+    "version": "Pre"
   },
   {
     "title": "Travel Log: Gathering Place",
@@ -3580,7 +3594,7 @@
     "date": "2021-10-12",
     "series": "HoYoLAB/Articles",
     "type": "Article",
-    "version": null
+    "version": "Pre"
   },
   {
     "title": "Welcome to Arcadia｜Weekend Jump into the Duomension",
