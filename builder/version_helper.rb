@@ -35,11 +35,6 @@ module VersionHelper
       end
     end
 
-    versions << {
-      version: 'Pre',
-      start_date: '2021-10-01'
-    }
-
     versions.each_with_index do |version, index|
       if index.zero?
         version[:end_date] = Date.today.to_s
@@ -56,10 +51,17 @@ module VersionHelper
 
   def self.check(date)
     target = Date.parse(date)
+    versions = fetch_versions
 
-    fetch_versions.find do |version|
-      target >= Date.parse(version[:start_date]) &&
-        target <= Date.parse(version[:end_date])
-    end&.dig(:version)
+    version = versions.find do |entry|
+      target >= Date.parse(entry[:start_date]) &&
+        target <= Date.parse(entry[:end_date])
+    end
+
+    return version[:version] if version
+
+    return 'Pre' if target < Date.parse(versions.last[:start_date])
+
+    nil
   end
 end

@@ -117,10 +117,7 @@ function applyFilters(content) {
   if (currentVersion === "all") {
     filtered = content;
   } else if (currentVersion === "Pre") {
-    filtered = content.filter(
-      (item) =>
-        item.version?.startsWith("0") || item.version?.startsWith("Pre"),
-    );
+    filtered = content.filter((item) => item.version === "Pre");
   } else {
     filtered = content.filter((item) =>
       item.version?.startsWith(currentVersion),

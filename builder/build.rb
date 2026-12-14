@@ -11,8 +11,6 @@ content = []
 versions = VersionHelper.fetch_versions
 
 versions.each do |version|
-  next if version[:version] == 'Pre'
-
   content.concat(
     Missions.parse(
       version[:version],
