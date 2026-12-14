@@ -35,6 +35,11 @@ module VersionHelper
       end
     end
 
+    versions << {
+      version: 'Pre',
+      start_date: '2021-10-01'
+    }
+
     versions.each_with_index do |version, index|
       if index.zero?
         version[:end_date] = Date.today.to_s
