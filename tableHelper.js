@@ -147,7 +147,12 @@ export function populateTable(content) {
     localStorage.getItem("hsr-order-progress") ?? "{}",
   );
 
-  content.sort((a, b) => a.date.localeCompare(b.date));
+  content.sort((a, b) => {
+    if (!a.date) return b.date ? 1 : 0;
+    if (!b.date) return -1;
+
+    return a.date.localeCompare(b.date);
+  });
 
   /*
     Normal:
@@ -184,7 +189,7 @@ export function populateTable(content) {
 
     // Only present when table is expanded
     if (!isCollapsed) {
-      row.insertCell().textContent = item.date;
+      row.insertCell().textContent = item.date ?? "";
       row.insertCell().textContent = item.series ?? "";
       row.insertCell().textContent = item.type;
     }

@@ -16,7 +16,7 @@ versions.each do |version|
   content.concat(
     Missions.parse(
       version[:version],
-      version[:start]
+      version[:start_date]
     )
   )
 end
