@@ -178,7 +178,7 @@ export function populateTable(content) {
 
     const a = document.createElement("a");
 
-    a.href = getLink(item.wiki_title ?? item.title);
+    a.href = item.hoyo_link ? item.hoyo_link : getLink(item.wiki_title ?? item.title);
     a.textContent = item.title;
     a.target = "_blank";
 

@@ -4,6 +4,7 @@ require 'faraday'
 require 'json'
 require 'fileutils'
 require 'open-uri'
+require 'digest'
 
 class FandomApi
   BASE_URL = 'https://honkai-star-rail.fandom.com/api.php'
@@ -13,8 +14,7 @@ class FandomApi
   def self.fetch(options = {})
     FileUtils.mkdir_p(CACHE_DIR)
 
-    cache_key = options.values.join('-')
-                       .gsub(/[^0-9a-zA-Z_-]/, '_')
+    cache_key = Digest::SHA256.hexdigest(options.to_json)
 
     cache_file = File.join(CACHE_DIR, "#{cache_key}.json")
 

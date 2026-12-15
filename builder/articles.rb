@@ -18,7 +18,10 @@ class Articles
     html = response['parse']['text']['*']
     doc = Nokogiri::HTML(html)
 
-    events = []
+    articles = []
+    titles = []
+    hoyo_link = nil
+    external_links = {}
 
     doc.css('table:not(.navbox)').each do |table|
       table.css('tr').each do |row|
@@ -39,18 +42,45 @@ class Articles
 
         title = wiki_title.sub(%r{^HoYoLAB/Articles/}, '')
 
-        events << {
+        titles << wiki_title
+
+        articles << {
           title: title,
           wiki_title: wiki_title,
           date: date,
           series: page,
+          hoyo_link: hoyo_link,
           type: 'Article',
           version: VersionHelper.check(date)
         }
       end
     end
 
-    events
+    titles.each_slice(50) do |batch|
+      params = {
+        action: 'query',
+        prop: 'extlinks',
+        titles: batch.join('|'),
+        ellimit: 'max',
+        format: 'json'
+      }
+
+      response = FandomApi.fetch(params)
+
+      response.dig('query', 'pages').each_value do |page|
+        external_links[page['title']] = page['extlinks']
+      end
+    end
+
+    articles.each do |article|
+      links = external_links[article[:wiki_title]] || []
+
+      article[:hoyo_link] = links.find do |link|
+        link['*'].include?('hoyolab.com')
+      end&.dig('*')
+    end
+
+    articles
   end
 
   def self.clean_date(raw)
